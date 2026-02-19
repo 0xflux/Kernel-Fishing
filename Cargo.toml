@@ -1,0 +1,16 @@
+[package]
+name = "kernel_fishing"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["staticlib"]
+
+[profile.dev]
+panic = "abort"
+lto = true
+
+[profile.release]
+panic = "abort"
+lto = true
+codegen-units = 1
