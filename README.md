@@ -7,9 +7,6 @@ pulling in a full framework. Typical use cases include:
 
 - Resolving loaded module image bases at runtime (for example `ntoskrnl.exe` or other loaded drivers).
 - Locating unexported/internal routines by byte pattern when no stable export exists.
-- Building compatibility layers that need to adapt to kernel version differences.
-- Rapid prototyping and reverse-engineering helpers in VM/lab environments.
-- Keeping existing C driver code while moving targeted logic into Rust via a simple FFI boundary.
 
 The crate currently exports two FFI routines:
 
